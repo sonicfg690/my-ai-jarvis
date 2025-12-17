@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Dependencies
+node_modules/
+
+# Next.js build files
+.next/
+out/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
